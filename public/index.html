@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dept. of Electronics - Milestone Hub</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ergonomic vector glow backdrops -->
+    <div class="circuit-ambience">
+        <div class="glow-node node-1"></div>
+        <div class="glow-node node-2"></div>
+    </div>
+
+    <main class="electronics-panel">
+        <header class="panel-header">
+            <div>
+                <span class="dept-badge">SYSTEMS & LOGIC ARCHITECTURE</span>
+                <h1>Dept. of Electronics</h1>
+                <p class="subtitle">Lab Schedule & Project Milestone Operations Tracker</p>
+            </div>
+            <div class="live-status" id="current-date">00.00.0000</div>
+        </header>
+
+        <!-- Ergonomic Instrumentation Counters -->
+        <section class="instrumentation-grid">
+            <div class="gauge-card">
+                <span class="readout" id="stat-total">00</span>
+                <span class="meta">TOTAL SCOPE</span>
+            </div>
+            <div class="gauge-card">
+                <span class="readout" id="stat-done">00</span>
+                <span class="meta">RESOLVED</span>
+            </div>
+            <div class="gauge-card">
+                <span class="readout highlight" id="stat-rate">0%</span>
+                <span class="meta">DUTY CYCLE</span>
+            </div>
+        </section>
+
+        <!-- Task Input Controls Section -->
+        <section class="control-room">
+            <form id="todo-form" class="panel-form">
+                <div class="hardware-input-group">
+                    <input type="text" id="todo-input" placeholder="Initialize milestone task sequence..." required autocomplete="off">
+                    <select id="todo-priority">
+                        <option value="low">Low Priority</option>
+                        <option value="medium" selected>Medium Priority</option>
+                        <option value="high">Critical Priority</option>
+                    </select>
+                    <button type="submit" class="execute-btn">EXECUTE</button>
+                </div>
+            </form>
+
+            <div class="bus-container">
+                <ul id="todo-list" class="component-list">
+                    <!-- Loaded dynamically via engine script -->
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
